@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Model files
+/frozen_east_text_detection.pb
+
+
+# Images used for testing and development
+/reference/
+/debugging/
